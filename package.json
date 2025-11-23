@@ -5,11 +5,12 @@
   "homepage": "https://vladyslavyermakov.github.io/Interactive_team/",
   "scripts": {
     "start": "parcel src/*.html",
-    "build": "parcel build src/*.html --public-url /Interactive_team/"
+    "deploy": "gh-pages -d dist",
+    "build": "parcel build src/index.html --dist-dir dist --public-url ./"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/goitacademy/parcel-project-template.git"
+    "url": "git+https://github.com/vladyslavyermakov/Interactive_team.git"
   },
   "keywords": [],
   "author": "Alexander Repeta <alexander.repeta@gmail.com>",
